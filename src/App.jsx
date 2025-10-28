@@ -1,19 +1,16 @@
 import './App.css'
-import PersonajeCard from './components/PersonajeCard';
+import Home from './pages/Home';
 
 function App() {
-  const personaje = {
-    id: 1,
-    nombre: 'Meme 1',
-    descripcion: 'Este es un meme divertido.',
-    origen: 'Internet',
-    imagen: 'https://placehold.co/400'
-  };
 
   return (
     <div className="container">
       <h1>React Memes</h1>
-      <PersonajeCard personaje={personaje} />
+      <div className="row">
+        <div className="col">
+          <Home />
+        </div>
+      </div>
     </div>
   );
 }
