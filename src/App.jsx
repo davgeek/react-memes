@@ -1,18 +1,16 @@
-import './App.css'
-import Home from './pages/Home';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home.jsx';
+import './App.css';
 
 function App() {
-
   return (
-    <div className="container">
-      <h1>React Memes</h1>
-      <div className="row">
-        <div className="col">
-          <Home />
-        </div>
+    <Router>
+      <div className="min-vh-100">
+        <Routes>
+          <Route path="/" element={<Home />} />
+        </Routes>
       </div>
-    </div>
+    </Router>
   );
 }
-
 export default App;
