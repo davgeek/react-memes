@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 function PersonajeCard({ personaje }) {
   return (
     <div className="card h-100">
@@ -22,6 +24,13 @@ function PersonajeCard({ personaje }) {
             {personaje.origen}
           </span>
         </div>
+
+        <Link 
+          to={`/personaje/${personaje.id}`}
+          className="btn btn-primary btn-sm mt-auto"
+        >
+          Ver detalles
+        </Link>
       </div>
     </div>
   );
